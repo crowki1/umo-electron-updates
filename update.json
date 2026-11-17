@@ -1,6 +1,1 @@
-{
-  "version": "2.4.5",
-  "url": "https://github.com/crowki1/umo-electron-updates/releases/download/v2.4.5/Umo.Browser.Setup.2.4.5.exe",
-  "notes": "Обновлённый интерфейс: строгие иконки в тулбаре и адресной строке (назад/вперёд/обновить/домой, замок, внешние ссылки, история, загрузки, щит, профиль). Адресная строка теперь строго по центру тулбара. Открытие настроек и модалок на стеклянных темах — без подлагиваний: оптимизирован blur, убраны лишние слои композитинга.",
-  "sha256": "4BC265795949A356632EBCF4C373D12ABBFCCCA65282F835B2E041FD5F849D30"
-}
+{"sha256":"2A882F90EF7E54723A34945AF7789683E0FF9019DEA69B9E32234CAE3186595E","url":"https://github.com/crowki1/umo-electron-updates/releases/download/v2.5.0/Umo.Browser.Setup.2.5.0.exe","version":"2.5.0","notes":"Umo Browser 2.5.0: аккаунты, мгновенные уведомления, ответы админу, роли и аудит в админке, Telegram-бот."}
