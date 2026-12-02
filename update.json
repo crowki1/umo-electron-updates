@@ -1,1 +1,6 @@
-{"sha256":"2A882F90EF7E54723A34945AF7789683E0FF9019DEA69B9E32234CAE3186595E","url":"https://github.com/crowki1/umo-electron-updates/releases/download/v2.5.0/Umo.Browser.Setup.2.5.0.exe","version":"2.5.0","notes":"Umo Browser 2.5.0: аккаунты, мгновенные уведомления, ответы админу, роли и аудит в админке, Telegram-бот."}
+{
+  "version": "2.5.1",
+  "url": "https://github.com/crowki1/umo-electron-updates/releases/download/v2.5.1/Umo.Browser.Setup.2.5.1.exe",
+  "notes": "Восстановление вкладок после сбоя, поиск по вкладкам, надёжнее загрузки, защита незавершённых форм и проверка подписей расширений Chrome Web Store.",
+  "sha256": "8C4158ECA93E42DAD5F397A158B09A4DFA1CAA2BE0038181E6F9BA144CE0256C"
+}
