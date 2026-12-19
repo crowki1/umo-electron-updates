@@ -1,6 +1,6 @@
 {
-  "version": "2.5.1",
-  "url": "https://github.com/crowki1/umo-electron-updates/releases/download/v2.5.1/Umo.Browser.Setup.2.5.1.exe",
-  "notes": "Восстановление вкладок после сбоя, поиск по вкладкам, надёжнее загрузки, защита незавершённых форм и проверка подписей расширений Chrome Web Store.",
-  "sha256": "8C4158ECA93E42DAD5F397A158B09A4DFA1CAA2BE0038181E6F9BA144CE0256C"
+  "version": "2.5.9",
+  "url": "https://github.com/crowki1/umo-electron-updates/releases/download/v2.5.9/Umo.Browser.Setup.2.5.9.exe",
+  "notes": "Проверка сохранённых паролей по базе Have I Been Pwned; настройка положения часов, поисковой строки и табло на новой вкладке; ручное обновление через GitHub.",
+  "sha256": "2E8B27173602D8EBF209D5B347BB43929CC3DCB8B73BE2F387849675FDF4C71C"
 }
